@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2112610178550124667",
+    "created_at": "2026-10-20T18:21:31.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T19:21:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112610178550124667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1895944696545067008",
+          "start": 3,
+          "username": "xxxqq430295"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112610178550124667",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 85
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112112317089693897",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xxxqq430295: 一段好的关系，如果双方都是switch就像。\n上头的时候恨不得把对方玩烂，撕碎，吃掉然后抱在一起，直至肢体完全融合。\n脆弱的时候哼哼唧唧地把自己交给对方，因为你完全信任ta，所以怎么样都可以。\n你知道ta不会伤害你。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2112610178550124667",
+        "created_at": "2026-10-20T18:21:31.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:21:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112610178550124667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1895944696545067008",
+              "start": 3,
+              "username": "xxxqq430295"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112610178550124667",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 85
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112112317089693897",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xxxqq430295: 一段好的关系，如果双方都是switch就像。\n上头的时候恨不得把对方玩烂，撕碎，吃掉然后抱在一起，直至肢体完全融合。\n脆弱的时候哼哼唧唧地把自己交给对方，因为你完全信任ta，所以怎么样都可以。\n你知道ta不会伤害你。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1895944696545067008",
+        "conversation_id": "2112112317089693897",
+        "created_at": "2026-10-19T09:23:12.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:23:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112112317089693897"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112112317089693897",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 23295,
+          "like_count": 797,
+          "quote_count": 23,
+          "reply_count": 59,
+          "retweet_count": 85
+        },
+        "reply_settings": "everyone",
+        "text": "一段好的关系，如果双方都是switch就像。\n上头的时候恨不得把对方玩烂，撕碎，吃掉然后抱在一起，直至肢体完全融合。\n脆弱的时候哼哼唧唧地把自己交给对方，因为你完全信任ta，所以怎么样都可以。\n你知道ta不会伤害你。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2112610178550124667",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 1322,
+          "like_count": 31330,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6940
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-01T21:10:24.000Z",
+        "description": "不是文艺逼，只是说些傻逼说的话\n不高冷只是单纯脑子不好。\n不喜直接拉黑。\n互取随意。\n不会聊天，冒犯到你就当我傻逼\n混吃等死中\n等一个人。",
+        "id": "1895944696545067008",
+        "is_identity_verified": false,
+        "location": "为赋新词强说愁",
+        "most_recent_tweet_id": "2112605877173936449",
+        "name": "智齿痛",
+        "pinned_tweet_id": "2110984151314952464",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1895944696545067008/1756947980",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1927420624000983040/MoXQG0o-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6674,
+          "following_count": 24,
+          "like_count": 6681,
+          "listed_count": 16,
+          "media_count": 193,
+          "tweet_count": 2856
+        },
+        "url": "",
+        "username": "xxxqq430295",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

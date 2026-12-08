@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2125653909297566115",
+    "created_at": "2026-11-25T18:12:39.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T19:12:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125653909297566115"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2100831036804562944",
+          "start": 3,
+          "username": "Agonybw77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125653909297566115",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125290112917647612",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Agonybw77: 我对感兴趣的人的交友信号：点赞评论"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2125653909297566115",
+        "created_at": "2026-11-25T18:12:39.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T19:12:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125653909297566115"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2100831036804562944",
+              "start": 3,
+              "username": "Agonybw77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125653909297566115",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125290112917647612",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Agonybw77: 我对感兴趣的人的交友信号：点赞评论"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100831036804562944",
+        "conversation_id": "2125290112917647612",
+        "created_at": "2026-11-24T18:07:03.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:07:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125290112917647612"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125290112917647612",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 11795,
+          "like_count": 415,
+          "quote_count": 13,
+          "reply_count": 20,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "我对感兴趣的人的交友信号：点赞评论"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2125653909297566115",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1299,
+          "like_count": 30281,
+          "listed_count": 2,
+          "media_count": 607,
+          "tweet_count": 7015
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T06:16:40.000Z",
+        "description": "往事种种 你又记得我多少？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/yanshu_0707",
+                "end": 23,
+                "expanded_url": "https://t.me/yanshu_0707",
+                "start": 0,
+                "url": "https://t.co/2dAywaBw87"
+              }
+            ]
+          }
+        },
+        "id": "2100831036804562944",
+        "is_identity_verified": false,
+        "location": "Москва",
+        "most_recent_tweet_id": "2125585138818150595",
+        "name": "Agony",
+        "pinned_tweet_id": "2116629923721044401",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100831036804562944/1795151146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123640434480271360/60rdyzCo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 366,
+          "following_count": 31,
+          "like_count": 1324,
+          "listed_count": 1,
+          "media_count": 69,
+          "tweet_count": 564
+        },
+        "url": "https://t.co/2dAywaBw87",
+        "username": "Agonybw77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2112610421148684519",
+    "created_at": "2026-10-20T18:22:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T19:22:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112610421148684519"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1594630889673490432",
+          "start": 3,
+          "username": "f4m1ne_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112610421148684519",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3423
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112184044360552680",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @f4m1ne_: 어른이 된다는 것은 결국 자신을 구해 줄 사람이 없다는 사실을 알아 가는 과정인지도 모른다. 기다리던 연락은 오지 않고, 간절히 바라던 일은 다른 사람의 성취가 되어 돌아오며, 그토록 두려워했던 내일은 아무런 예고도 없이 도착…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2112610421148684519",
+        "created_at": "2026-10-20T18:22:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:22:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112610421148684519"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1594630889673490432",
+              "start": 3,
+              "username": "f4m1ne_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112610421148684519",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3423
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112184044360552680",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @f4m1ne_: 어른이 된다는 것은 결국 자신을 구해 줄 사람이 없다는 사실을 알아 가는 과정인지도 모른다. 기다리던 연락은 오지 않고, 간절히 바라던 일은 다른 사람의 성취가 되어 돌아오며, 그토록 두려워했던 내일은 아무런 예고도 없이 도착…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1594630889673490432",
+        "conversation_id": "2112184044360552680",
+        "created_at": "2026-10-19T14:08:13.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:08:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112184044360552680"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112184044360552680",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2876,
+          "impression_count": 357376,
+          "like_count": 12850,
+          "quote_count": 293,
+          "reply_count": 1,
+          "retweet_count": 3423
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "어른이 된다는 것은 결국 자신을 구해 줄 사람이 없다는 사실을 알아 가는 과정인지도 모른다. 기다리던 연락은 오지 않고, 간절히 바라던 일은 다른 사람의 성취가 되어 돌아오며, 그토록 두려워했던 내일은 아무런 예고도 없이 도착한다."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2112610421148684519",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 1322,
+          "like_count": 31331,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6942
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-21T09:56:53.000Z",
+        "description": "",
+        "id": "1594630889673490432",
+        "is_identity_verified": false,
+        "location": "일반 교양의 계루 외.",
+        "most_recent_tweet_id": "2112589492473524604",
+        "name": "공란",
+        "pinned_tweet_id": "1982318042093891911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1594630889673490432/1767013483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020828998851530752/jEbTqWm__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 46,
+          "like_count": 777,
+          "listed_count": 2,
+          "media_count": 7,
+          "tweet_count": 526
+        },
+        "url": "",
+        "username": "f4m1ne_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

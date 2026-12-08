@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2092036622514581504"
+      ],
+      "media_source_tweet_id": [
+        "2092036635965698275"
+      ]
+    },
+    "author_id": "1493643433499582474",
+    "conversation_id": "2128395290604670996",
+    "created_at": "2026-12-03T07:45:55.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T08:45:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128395290604670996"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1681077057617272832",
+          "start": 3,
+          "username": "rangel_mig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5p67LshGkT",
+          "end": 109,
+          "expanded_url": "https://x.com/eat5G/status/2092036635965698275/video/1",
+          "media_key": "13_2092036622514581504",
+          "start": 86,
+          "url": "https://t.co/5p67LshGkT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128395290604670996",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2092036622514581504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1026
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127912716610437614",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rangel_mig: eu me sinto assim em qualquer ambiente que envolva situações adultas  https://t.co/5p67LshGkT"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9196,
+        "height": 576,
+        "media_key": "13_2092036622514581504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2092036622514581504/img/iz7wFunLVx2ub43t.jpg",
+        "public_metrics": {
+          "view_count": 23489774
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/320x320/7KMVgneLkGdy590S.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/576x576/byIuJRQRM9fKCGf2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2092036622514581504/pl/5_4Q77fq3MkfdGP6.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2092036622514581504"
+          ],
+          "media_source_tweet_id": [
+            "2092036635965698275"
+          ]
+        },
+        "author_id": "1493643433499582474",
+        "conversation_id": "2128395290604670996",
+        "created_at": "2026-12-03T07:45:55.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:45:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128395290604670996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1681077057617272832",
+              "start": 3,
+              "username": "rangel_mig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5p67LshGkT",
+              "end": 109,
+              "expanded_url": "https://x.com/eat5G/status/2092036635965698275/video/1",
+              "media_key": "13_2092036622514581504",
+              "start": 86,
+              "url": "https://t.co/5p67LshGkT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128395290604670996",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2092036622514581504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1026
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127912716610437614",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rangel_mig: eu me sinto assim em qualquer ambiente que envolva situações adultas  https://t.co/5p67LshGkT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2092036622514581504"
+          ],
+          "media_source_tweet_id": [
+            "2092036635965698275"
+          ]
+        },
+        "author_id": "1681077057617272832",
+        "conversation_id": "2127912716610437614",
+        "created_at": "2026-12-01T23:48:21.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T00:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127912716610437614"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5p67LshGkT",
+              "end": 93,
+              "expanded_url": "https://x.com/eat5G/status/2092036635965698275/video/1",
+              "media_key": "13_2092036622514581504",
+              "start": 70,
+              "url": "https://t.co/5p67LshGkT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127912716610437614",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2092036622514581504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 134,
+          "impression_count": 33029,
+          "like_count": 4565,
+          "quote_count": 25,
+          "reply_count": 6,
+          "retweet_count": 1026
+        },
+        "reply_settings": "everyone",
+        "text": "eu me sinto assim em qualquer ambiente que envolva situações adultas  https://t.co/5p67LshGkT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2092036622514581504"
+          ]
+        },
+        "author_id": "1272443484859961344",
+        "conversation_id": "2092036635965698275",
+        "created_at": "2026-08-24T23:49:36.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-25T00:49:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2092036635965698275"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ARYv7CqQ1r",
+              "end": 23,
+              "expanded_url": "https://x.com/eat5G/status/2092036635965698275/video/1",
+              "media_key": "13_2092036622514581504",
+              "start": 0,
+              "url": "https://t.co/ARYv7CqQ1r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2092036635965698275",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2092036622514581504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11075,
+          "impression_count": 48431152,
+          "like_count": 71608,
+          "quote_count": 1386,
+          "reply_count": 190,
+          "retweet_count": 10560
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ARYv7CqQ1r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2128395290604670996",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1298,
+          "like_count": 30382,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 7035
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-17T23:03:19.000Z",
+        "description": "It’s not my fault, it’s Murphy’s law",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/miguel_armuniz…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/miguel_armuniz?exln=a3p5emZjOGZoejl6&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/gKPefzkfgX"
+              }
+            ]
+          }
+        },
+        "id": "1681077057617272832",
+        "is_identity_verified": false,
+        "location": "Saturn",
+        "most_recent_tweet_id": "2128362930068734181",
+        "name": "Migo",
+        "pinned_tweet_id": "2050150407486259651",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1681077057617272832/1766293338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116881556857860097/QCSQ-II3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4617,
+          "following_count": 977,
+          "like_count": 86661,
+          "listed_count": 4,
+          "media_count": 7913,
+          "tweet_count": 24616
+        },
+        "url": "https://t.co/gKPefzkfgX",
+        "username": "rangel_mig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

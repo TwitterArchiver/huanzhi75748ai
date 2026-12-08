@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2125671275150573716",
+    "created_at": "2026-11-25T19:21:39.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T20:21:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125671275150573716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2034946103507038209",
+          "start": 3,
+          "username": "yoislz0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125671275150573716",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3406
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125059905271075318",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yoislz0: 冷脸萌平常：ᗜ - ᗜ\n冷脸萌害羞：,,ᗜ - ᗜ,,\n冷脸萌开心：ᗜ ᴗ ᗜ\n冷脸萌不开心：ᗜ ‸ ᗜ\n冷脸萌生气：ᗜ - ᗜ💢\n冷脸萌睡着：ᶻz ₍ _    _ ₎\n冷脸萌比耶：✌︎ ᗜ ֊ ᗜ◞\n冷萌脸卖萌：ᗜ 𖥦 ᗜ \n冷脸萌被夸了暗爽：ᗜ…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2125671275150573716",
+        "created_at": "2026-11-25T19:21:39.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:21:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125671275150573716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2034946103507038209",
+              "start": 3,
+              "username": "yoislz0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125671275150573716",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3406
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125059905271075318",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yoislz0: 冷脸萌平常：ᗜ - ᗜ\n冷脸萌害羞：,,ᗜ - ᗜ,,\n冷脸萌开心：ᗜ ᴗ ᗜ\n冷脸萌不开心：ᗜ ‸ ᗜ\n冷脸萌生气：ᗜ - ᗜ💢\n冷脸萌睡着：ᶻz ₍ _    _ ₎\n冷脸萌比耶：✌︎ ᗜ ֊ ᗜ◞\n冷萌脸卖萌：ᗜ 𖥦 ᗜ \n冷脸萌被夸了暗爽：ᗜ…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2034946103507038209",
+        "conversation_id": "2125059905271075318",
+        "created_at": "2026-11-24T02:52:17.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:52:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125059905271075318"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125059905271075318",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7544,
+          "impression_count": 593886,
+          "like_count": 15951,
+          "quote_count": 1640,
+          "reply_count": 54,
+          "retweet_count": 3406
+        },
+        "reply_settings": "everyone",
+        "text": "冷脸萌平常：ᗜ - ᗜ\n冷脸萌害羞：,,ᗜ - ᗜ,,\n冷脸萌开心：ᗜ ᴗ ᗜ\n冷脸萌不开心：ᗜ ‸ ᗜ\n冷脸萌生气：ᗜ - ᗜ💢\n冷脸萌睡着：ᶻz ₍ _    _ ₎\n冷脸萌比耶：✌︎ ᗜ ֊ ᗜ◞\n冷萌脸卖萌：ᗜ 𖥦 ᗜ \n冷脸萌被夸了暗爽：ᗜ ֊ ᗜ\n\n谁会不爱冷脸萌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2125671275150573716",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1299,
+          "like_count": 30313,
+          "listed_count": 2,
+          "media_count": 607,
+          "tweet_count": 7025
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-20T10:52:25.000Z",
+        "description": "",
+        "id": "2034946103507038209",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125626929512595486",
+        "name": "yois",
+        "pinned_tweet_id": "2096186587566768188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034946103507038209/1774004272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118909573541359616/BGtL1oet_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 69,
+          "like_count": 2363,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 3351
+        },
+        "url": "",
+        "username": "yoislz0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

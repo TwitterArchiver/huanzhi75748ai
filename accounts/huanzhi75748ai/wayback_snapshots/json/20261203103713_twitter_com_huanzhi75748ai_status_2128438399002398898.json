@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2128438399002398898",
+    "created_at": "2026-12-03T10:37:13.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T11:37:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128438399002398898"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2127014181199286272",
+          "start": 3,
+          "username": "yt3ywg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128438399002398898",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1337
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127911442146042087",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yt3ywg: 性癖って、過去のトラウマや経験に由来すること多くない？\n私も昔、親にビンタされたり髪を掴まれたりしてたんだけど、当時はただストレスでしかなかったのに、今になってはそうされたいと思うことがある\n意味わからないね"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2128438399002398898",
+        "created_at": "2026-12-03T10:37:13.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128438399002398898"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2127014181199286272",
+              "start": 3,
+              "username": "yt3ywg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128438399002398898",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1337
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127911442146042087",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yt3ywg: 性癖って、過去のトラウマや経験に由来すること多くない？\n私も昔、親にビンタされたり髪を掴まれたりしてたんだけど、当時はただストレスでしかなかったのに、今になってはそうされたいと思うことがある\n意味わからないね"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2127014181199286272",
+        "conversation_id": "2127911442146042087",
+        "created_at": "2026-12-01T23:43:17.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T00:43:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127911442146042087"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127911442146042087",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2928,
+          "impression_count": 774540,
+          "like_count": 17556,
+          "quote_count": 1120,
+          "reply_count": 47,
+          "retweet_count": 1337
+        },
+        "reply_settings": "everyone",
+        "text": "性癖って、過去のトラウマや経験に由来すること多くない？\n私も昔、親にビンタされたり髪を掴まれたりしてたんだけど、当時はただストレスでしかなかったのに、今になってはそうされたいと思うことがある\n意味わからないね"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2128438399002398898",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1298,
+          "like_count": 30403,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 7036
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-29T12:18:47.000Z",
+        "description": "性癖やレポ垂れ流しアカウント\n被虐まではいかないメンタル弱々M女",
+        "id": "2127014181199286272",
+        "is_identity_verified": false,
+        "location": "関東",
+        "most_recent_tweet_id": "2128431684085293522",
+        "name": "ふみふみ",
+        "pinned_tweet_id": "2127319867028373969",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 4,
+          "like_count": 184,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "yt3ywg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112410541344075776"
+      ],
+      "media_source_tweet_id": [
+        "2112410557882191928"
+      ]
+    },
+    "author_id": "1493643433499582474",
+    "conversation_id": "2112610104629690682",
+    "created_at": "2026-10-20T18:21:13.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T19:21:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112610104629690682"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2073835944248221696",
+          "start": 3,
+          "username": "qaq_anan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8DPpLKm3t8",
+          "end": 90,
+          "expanded_url": "https://x.com/qaq_anan/status/2112410557882191928/photo/1",
+          "media_key": "3_2112410541344075776",
+          "start": 67,
+          "url": "https://t.co/8DPpLKm3t8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112610104629690682",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112410541344075776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112410557882191928",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qaq_anan: 微信，QQ，抖音，小红书，推特，脆，我掌握了这么多社交软件的使用，然而这些软件里找我聊天的人竟然高达了零 https://t.co/8DPpLKm3t8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1290,
+        "media_key": "3_2112410541344075776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDKMgCasAAgI81.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112410541344075776"
+          ],
+          "media_source_tweet_id": [
+            "2112410557882191928"
+          ]
+        },
+        "author_id": "1493643433499582474",
+        "conversation_id": "2112610104629690682",
+        "created_at": "2026-10-20T18:21:13.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:21:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112610104629690682"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2073835944248221696",
+              "start": 3,
+              "username": "qaq_anan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8DPpLKm3t8",
+              "end": 90,
+              "expanded_url": "https://x.com/qaq_anan/status/2112410557882191928/photo/1",
+              "media_key": "3_2112410541344075776",
+              "start": 67,
+              "url": "https://t.co/8DPpLKm3t8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112610104629690682",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112410541344075776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112410557882191928",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qaq_anan: 微信，QQ，抖音，小红书，推特，脆，我掌握了这么多社交软件的使用，然而这些软件里找我聊天的人竟然高达了零 https://t.co/8DPpLKm3t8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112410541344075776"
+          ]
+        },
+        "author_id": "2073835944248221696",
+        "conversation_id": "2112410557882191928",
+        "created_at": "2026-10-20T05:08:18.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:08:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112410557882191928"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8DPpLKm3t8",
+              "end": 76,
+              "expanded_url": "https://x.com/qaq_anan/status/2112410557882191928/photo/1",
+              "media_key": "3_2112410541344075776",
+              "start": 53,
+              "url": "https://t.co/8DPpLKm3t8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112410557882191928",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112410541344075776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 19773,
+          "like_count": 391,
+          "quote_count": 9,
+          "reply_count": 159,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "微信，QQ，抖音，小红书，推特，脆，我掌握了这么多社交软件的使用，然而这些软件里找我聊天的人竟然高达了零 https://t.co/8DPpLKm3t8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2112610104629690682",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 1322,
+          "like_count": 31328,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6939
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-05T18:34:29.000Z",
+        "description": "真人。\n随便发的",
+        "id": "2073835944248221696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112565026192323046",
+        "name": "干嘛。",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110025082471084033/2xtrYxOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 49,
+          "like_count": 1806,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 106
+        },
+        "url": "",
+        "username": "qaq_anan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

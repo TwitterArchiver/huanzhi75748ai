@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2111473050617356696",
+    "created_at": "2026-10-17T15:02:59.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T16:02:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111473050617356696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1495365226400972801",
+          "start": 3,
+          "username": "yuurei_u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111473050617356696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2057785839598645668",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuurei_u: 我有一些截图截下来了没有能发的人于是就在相册吃灰了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2111473050617356696",
+        "created_at": "2026-10-17T15:02:59.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:02:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111473050617356696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1495365226400972801",
+              "start": 3,
+              "username": "yuurei_u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111473050617356696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2057785839598645668",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuurei_u: 我有一些截图截下来了没有能发的人于是就在相册吃灰了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495365226400972801",
+        "conversation_id": "2057785839598645668",
+        "created_at": "2026-05-22T11:29:10.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-22T12:29:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2057785839598645668"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2057785839598645668",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 76,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我有一些截图截下来了没有能发的人于是就在相册吃灰了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2111473050617356696",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 1323,
+          "like_count": 31320,
+          "listed_count": 2,
+          "media_count": 606,
+          "tweet_count": 6926
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-20T11:51:06.000Z",
+        "description": "N/A",
+        "id": "1495365226400972801",
+        "is_identity_verified": false,
+        "location": "Sekai",
+        "most_recent_tweet_id": "2111274859376624085",
+        "name": "yuurei",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495365226400972801/1778675344",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050959578888818688/YeyufoO3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 101,
+          "like_count": 3118,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 832
+        },
+        "url": "",
+        "username": "yuurei_u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117138703147528193"
+      ],
+      "media_source_tweet_id": [
+        "2117138707891343754"
+      ]
+    },
+    "author_id": "1493643433499582474",
+    "conversation_id": "2117619617174880390",
+    "created_at": "2026-11-03T14:07:14.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T15:07:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117619617174880390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1671616840315940872",
+          "start": 3,
+          "username": "ygeovana__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yDO3PW1NBw",
+          "end": 104,
+          "expanded_url": "https://x.com/ygeovana__/status/2117138707891343754/photo/1",
+          "media_key": "3_2117138703147528193",
+          "start": 81,
+          "url": "https://t.co/yDO3PW1NBw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117619617174880390",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2117138703147528193"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35306
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117138707891343754",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ygeovana__: passei o ano falando que ia emagrecer deu novembro e eu tô assim https://t.co/yDO3PW1NBw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2117138703147528193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGWbvVW8AEA8O5.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117138703147528193"
+          ],
+          "media_source_tweet_id": [
+            "2117138707891343754"
+          ]
+        },
+        "author_id": "1493643433499582474",
+        "conversation_id": "2117619617174880390",
+        "created_at": "2026-11-03T14:07:14.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:07:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117619617174880390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1671616840315940872",
+              "start": 3,
+              "username": "ygeovana__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yDO3PW1NBw",
+              "end": 104,
+              "expanded_url": "https://x.com/ygeovana__/status/2117138707891343754/photo/1",
+              "media_key": "3_2117138703147528193",
+              "start": 81,
+              "url": "https://t.co/yDO3PW1NBw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117619617174880390",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2117138703147528193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35306
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117138707891343754",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ygeovana__: passei o ano falando que ia emagrecer deu novembro e eu tô assim https://t.co/yDO3PW1NBw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117138703147528193"
+          ]
+        },
+        "author_id": "1671616840315940872",
+        "conversation_id": "2117138707891343754",
+        "created_at": "2026-11-02T06:16:17.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:16:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117138707891343754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yDO3PW1NBw",
+              "end": 88,
+              "expanded_url": "https://x.com/ygeovana__/status/2117138707891343754/photo/1",
+              "media_key": "3_2117138703147528193",
+              "start": 65,
+              "url": "https://t.co/yDO3PW1NBw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117138707891343754",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2117138703147528193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1859,
+          "impression_count": 1288930,
+          "like_count": 123965,
+          "quote_count": 1458,
+          "reply_count": 234,
+          "retweet_count": 35306
+        },
+        "reply_settings": "everyone",
+        "text": "passei o ano falando que ia emagrecer deu novembro e eu tô assim https://t.co/yDO3PW1NBw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2117619617174880390",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 1314,
+          "like_count": 31398,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6971
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-21T20:31:50.000Z",
+        "description": "único lugar que eu não quero performar",
+        "id": "1671616840315940872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117610008988852409",
+        "name": "vírus da dengue - dengosa",
+        "pinned_tweet_id": "2012046648869019767",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671616840315940872/1792476623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117138779324420096/o94W1Cgl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 111,
+          "like_count": 57083,
+          "listed_count": 0,
+          "media_count": 221,
+          "tweet_count": 3702
+        },
+        "url": "",
+        "username": "ygeovana__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

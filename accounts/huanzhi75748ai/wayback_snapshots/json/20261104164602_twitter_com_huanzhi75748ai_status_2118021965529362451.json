@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2118021965529362451",
+    "created_at": "2026-11-04T16:46:02.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T17:46:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118021965529362451"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1916370907280642048",
+          "start": 3,
+          "username": "qngfng188170"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118021965529362451",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 222
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117597782857142367",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qngfng188170: 我性压抑了，有没有约抱的，就是抱着什么都不干，就那种两个人就窝在被子里抱着然后亲亲脸，鼻息弱弱的湿暖的贴在下垂的睫毛边，静静的，然后我对着你说我好爱你你说你也是，我做梦都想要这样，好想哭，我好累"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2118021965529362451",
+        "created_at": "2026-11-04T16:46:02.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:46:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118021965529362451"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1916370907280642048",
+              "start": 3,
+              "username": "qngfng188170"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118021965529362451",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 222
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117597782857142367",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qngfng188170: 我性压抑了，有没有约抱的，就是抱着什么都不干，就那种两个人就窝在被子里抱着然后亲亲脸，鼻息弱弱的湿暖的贴在下垂的睫毛边，静静的，然后我对着你说我好爱你你说你也是，我做梦都想要这样，好想哭，我好累"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1916370907280642048",
+        "conversation_id": "2117597782857142367",
+        "created_at": "2026-11-03T12:40:29.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:40:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117597782857142367"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117597782857142367",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 122062,
+          "like_count": 2158,
+          "quote_count": 50,
+          "reply_count": 399,
+          "retweet_count": 222
+        },
+        "reply_settings": "everyone",
+        "text": "我性压抑了，有没有约抱的，就是抱着什么都不干，就那种两个人就窝在被子里抱着然后亲亲脸，鼻息弱弱的湿暖的贴在下垂的睫毛边，静静的，然后我对着你说我好爱你你说你也是，我做梦都想要这样，好想哭，我好累"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2118021978707956150",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 1314,
+          "like_count": 31401,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6978
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-27T05:56:53.000Z",
+        "description": "",
+        "id": "1916370907280642048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118009782716219792",
+        "name": "熟睡",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090067032385703936/bgpzWdHl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 79,
+          "like_count": 207,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "qngfng188170",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

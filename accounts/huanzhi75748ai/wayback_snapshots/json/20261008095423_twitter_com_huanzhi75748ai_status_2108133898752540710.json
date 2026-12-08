@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107628957562765312"
+      ],
+      "media_source_tweet_id": [
+        "2107628964378468367"
+      ]
+    },
+    "author_id": "1493643433499582474",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108133898752540710",
+    "created_at": "2026-10-08T09:54:23.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T10:54:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108133898752540710"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2034946103507038209",
+          "start": 3,
+          "username": "namelily01"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7JyNcGU38B",
+          "end": 44,
+          "expanded_url": "https://x.com/namelily01/status/2107628964378468367/photo/1",
+          "media_key": "3_2107628957562765312",
+          "start": 21,
+          "url": "https://t.co/7JyNcGU38B"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108133898752540710",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107628957562765312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1255
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107628964378468367",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @namelily01: 我本人： https://t.co/7JyNcGU38B"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1428,
+        "media_key": "3_2107628957562765312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_NXsXbAAA-_BT.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107628957562765312"
+          ],
+          "media_source_tweet_id": [
+            "2107628964378468367"
+          ]
+        },
+        "author_id": "1493643433499582474",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108133898752540710",
+        "created_at": "2026-10-08T09:54:23.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:54:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108133898752540710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2034946103507038209",
+              "start": 3,
+              "username": "namelily01"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7JyNcGU38B",
+              "end": 44,
+              "expanded_url": "https://x.com/namelily01/status/2107628964378468367/photo/1",
+              "media_key": "3_2107628957562765312",
+              "start": 21,
+              "url": "https://t.co/7JyNcGU38B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108133898752540710",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107628957562765312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1255
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107628964378468367",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @namelily01: 我本人： https://t.co/7JyNcGU38B"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107628957562765312"
+          ]
+        },
+        "author_id": "2034946103507038209",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107628964378468367",
+        "created_at": "2026-10-07T00:27:57.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:27:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107628964378468367"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7JyNcGU38B",
+              "end": 28,
+              "expanded_url": "https://x.com/namelily01/status/2107628964378468367/photo/1",
+              "media_key": "3_2107628957562765312",
+              "start": 5,
+              "url": "https://t.co/7JyNcGU38B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107628964378468367",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107628957562765312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 366,
+          "impression_count": 285873,
+          "like_count": 17752,
+          "quote_count": 85,
+          "reply_count": 179,
+          "retweet_count": 1255
+        },
+        "reply_settings": "everyone",
+        "text": "我本人： https://t.co/7JyNcGU38B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2108133898752540710",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 1323,
+          "like_count": 31330,
+          "listed_count": 2,
+          "media_count": 599,
+          "tweet_count": 6909
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-20T10:52:25.000Z",
+        "description": "",
+        "id": "2034946103507038209",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108122321085161538",
+        "name": "yois",
+        "pinned_tweet_id": "2101648051505168887",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034946103507038209/1774004272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045403745039929344/wFGiBP1Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 64,
+          "like_count": 1407,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2076
+        },
+        "url": "",
+        "username": "namelily01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

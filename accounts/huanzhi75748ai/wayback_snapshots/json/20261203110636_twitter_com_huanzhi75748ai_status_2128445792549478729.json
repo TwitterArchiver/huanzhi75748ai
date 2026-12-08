@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2128445792549478729",
+    "created_at": "2026-12-03T11:06:36.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T12:06:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128445792549478729"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1687248881757868034",
+          "start": 3,
+          "username": "sn0w_0125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128445792549478729",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128055102258950259",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sn0w_0125: 我根本不怕视奸有人懂吗，点进我的主页只能看到毫无营养的废话日常 无趣的回复和巨量的转帖。究竟谁会有耐心看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2128445792549478729",
+        "created_at": "2026-12-03T11:06:36.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T12:06:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128445792549478729"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1687248881757868034",
+              "start": 3,
+              "username": "sn0w_0125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128445792549478729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128055102258950259",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sn0w_0125: 我根本不怕视奸有人懂吗，点进我的主页只能看到毫无营养的废话日常 无趣的回复和巨量的转帖。究竟谁会有耐心看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687248881757868034",
+        "conversation_id": "2128055102258950259",
+        "created_at": "2026-12-02T09:14:08.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:14:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128055102258950259"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128055102258950259",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 19769,
+          "like_count": 617,
+          "quote_count": 28,
+          "reply_count": 15,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "我根本不怕视奸有人懂吗，点进我的主页只能看到毫无营养的废话日常 无趣的回复和巨量的转帖。究竟谁会有耐心看"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2128445792549478729",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1299,
+          "like_count": 30416,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 7037
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T23:47:46.000Z",
+        "description": "你与雪有一个共同点",
+        "id": "1687248881757868034",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128445157230182650",
+        "name": "mushroom",
+        "pinned_tweet_id": "2126673781506609654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687248881757868034/1747658440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085337703722422272/OH3WMKv2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 0,
+          "like_count": 221,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 216
+        },
+        "url": "",
+        "username": "sn0w_0125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

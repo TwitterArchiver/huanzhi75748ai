@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2060429398042656970",
+    "created_at": "2026-10-17T15:02:44.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T16:02:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111472988902375459"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1495365226400972801",
+          "start": 0,
+          "username": "yuurei_u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111472988902375459",
+    "in_reply_to_user_id": "1495365226400972801",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2060429398042656970",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuurei_u 我三种状态："
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2060429386747453440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HJgdnFHboAAMjn9.jpg",
+        "width": 854
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2060429398042656970",
+        "created_at": "2026-10-17T15:02:44.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:02:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111472988902375459"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1495365226400972801",
+              "start": 0,
+              "username": "yuurei_u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111472988902375459",
+        "in_reply_to_user_id": "1495365226400972801",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2060429398042656970",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuurei_u 我三种状态："
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2060429386747453440"
+          ]
+        },
+        "author_id": "1495365226400972801",
+        "conversation_id": "2060429398042656970",
+        "created_at": "2026-05-29T18:33:44.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-29T19:33:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2060429398042656970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/62UScIcqWY",
+              "end": 34,
+              "expanded_url": "https://x.com/yuurei_u/status/2060429398042656970/photo/1",
+              "media_key": "3_2060429386747453440",
+              "start": 11,
+              "url": "https://t.co/62UScIcqWY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2060429398042656970",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2060429386747453440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个世界上的三种人： https://t.co/62UScIcqWY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2111472988902375459",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 1323,
+          "like_count": 31319,
+          "listed_count": 2,
+          "media_count": 606,
+          "tweet_count": 6925
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-20T11:51:06.000Z",
+        "description": "N/A",
+        "id": "1495365226400972801",
+        "is_identity_verified": false,
+        "location": "Sekai",
+        "most_recent_tweet_id": "2111274859376624085",
+        "name": "yuurei",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495365226400972801/1778675344",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050959578888818688/YeyufoO3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 101,
+          "like_count": 3118,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 832
+        },
+        "url": "",
+        "username": "yuurei_u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

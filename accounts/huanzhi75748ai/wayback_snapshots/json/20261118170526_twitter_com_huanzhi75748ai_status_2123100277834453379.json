@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2123100277834453379",
+    "created_at": "2026-11-18T17:05:26.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:05:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123100277834453379"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1724806917481201664",
+          "start": 3,
+          "username": "justherangel"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123100277834453379",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 426
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122791374906937473",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @justherangel: j'ai une grosse libido alors que je suis super complexée par mon corps c'est un mélange qui me ronge grave"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2123100277834453379",
+        "created_at": "2026-11-18T17:05:26.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123100277834453379"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1724806917481201664",
+              "start": 3,
+              "username": "justherangel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123100277834453379",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 426
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122791374906937473",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @justherangel: j'ai une grosse libido alors que je suis super complexée par mon corps c'est un mélange qui me ronge grave"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1724806917481201664",
+        "conversation_id": "2122791374906937473",
+        "created_at": "2026-11-17T20:37:57.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T21:37:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122791374906937473"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122791374906937473",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 47503,
+          "like_count": 2446,
+          "quote_count": 21,
+          "reply_count": 15,
+          "retweet_count": 426
+        },
+        "reply_settings": "everyone",
+        "text": "j'ai une grosse libido alors que je suis super complexée par mon corps c'est un mélange qui me ronge grave"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2123100277834453379",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1308,
+          "like_count": 30201,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6990
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-15T15:10:41.000Z",
+        "description": "on s'est jamais présentés",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+n3MO7NyXUO04M…",
+                "end": 23,
+                "expanded_url": "https://t.me/+n3MO7NyXUO04MzVk",
+                "start": 0,
+                "url": "https://t.co/AtCVFSAUCS"
+              }
+            ]
+          }
+        },
+        "id": "1724806917481201664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123065752454304000",
+        "name": "ً",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1724806917481201664/1787341825",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090889053864357888/pKmlP4BQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1059,
+          "following_count": 221,
+          "like_count": 1228,
+          "listed_count": 2,
+          "media_count": 4,
+          "tweet_count": 839
+        },
+        "url": "https://t.co/AtCVFSAUCS",
+        "username": "justherangel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

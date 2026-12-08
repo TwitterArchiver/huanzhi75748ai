@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111448709427015680",
+        "3_2111448709192151041",
+        "3_2111448709859020800",
+        "3_2111448709192093696"
+      ]
+    },
+    "author_id": "1493643433499582474",
+    "conversation_id": "2111448869116740049",
+    "created_at": "2026-10-17T13:26:53.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T14:26:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111448869116740049"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/DPfkTVm3ry",
+          "end": 55,
+          "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+          "media_key": "3_2111448709427015680",
+          "start": 32,
+          "url": "https://t.co/DPfkTVm3ry"
+        },
+        {
+          "display_url": "pic.x.com/DPfkTVm3ry",
+          "end": 55,
+          "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+          "media_key": "3_2111448709192151041",
+          "start": 32,
+          "url": "https://t.co/DPfkTVm3ry"
+        },
+        {
+          "display_url": "pic.x.com/DPfkTVm3ry",
+          "end": 55,
+          "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+          "media_key": "3_2111448709859020800",
+          "start": 32,
+          "url": "https://t.co/DPfkTVm3ry"
+        },
+        {
+          "display_url": "pic.x.com/DPfkTVm3ry",
+          "end": 55,
+          "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+          "media_key": "3_2111448709192093696",
+          "start": 32,
+          "url": "https://t.co/DPfkTVm3ry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111448869116740049",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111448709427015680"
+      },
+      {
+        "media_key": "3_2111448709192151041"
+      },
+      {
+        "media_key": "3_2111448709859020800"
+      },
+      {
+        "media_key": "3_2111448709192093696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这是我们院长养的鹅 珍珠鸡 鸵鸟和鹿。真好呀，我也想开动物园玩 https://t.co/DPfkTVm3ry"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2111448709427015680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1fag7asAAHUek.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2111448709192151041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1fagDa8AE5L_F.jpg",
+        "width": 2304
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2111448709859020800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1faiiakAAQODs.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2111448709192093696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1fagDaEAAwGxS.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111448709427015680",
+            "3_2111448709192151041",
+            "3_2111448709859020800",
+            "3_2111448709192093696"
+          ]
+        },
+        "author_id": "1493643433499582474",
+        "conversation_id": "2111448869116740049",
+        "created_at": "2026-10-17T13:26:53.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:26:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111448869116740049"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DPfkTVm3ry",
+              "end": 55,
+              "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+              "media_key": "3_2111448709427015680",
+              "start": 32,
+              "url": "https://t.co/DPfkTVm3ry"
+            },
+            {
+              "display_url": "pic.x.com/DPfkTVm3ry",
+              "end": 55,
+              "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+              "media_key": "3_2111448709192151041",
+              "start": 32,
+              "url": "https://t.co/DPfkTVm3ry"
+            },
+            {
+              "display_url": "pic.x.com/DPfkTVm3ry",
+              "end": 55,
+              "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+              "media_key": "3_2111448709859020800",
+              "start": 32,
+              "url": "https://t.co/DPfkTVm3ry"
+            },
+            {
+              "display_url": "pic.x.com/DPfkTVm3ry",
+              "end": 55,
+              "expanded_url": "https://x.com/huanzhi75748ai/status/2111448869116740049/photo/1",
+              "media_key": "3_2111448709192093696",
+              "start": 32,
+              "url": "https://t.co/DPfkTVm3ry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111448869116740049",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111448709427015680"
+          },
+          {
+            "media_key": "3_2111448709192151041"
+          },
+          {
+            "media_key": "3_2111448709859020800"
+          },
+          {
+            "media_key": "3_2111448709192093696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是我们院长养的鹅 珍珠鸡 鸵鸟和鹿。真好呀，我也想开动物园玩 https://t.co/DPfkTVm3ry"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2111448869116740049",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 379,
+          "following_count": 1322,
+          "like_count": 31297,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6919
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

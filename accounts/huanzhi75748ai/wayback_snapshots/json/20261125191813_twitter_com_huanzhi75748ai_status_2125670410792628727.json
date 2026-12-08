@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2125670410792628727",
+    "created_at": "2026-11-25T19:18:13.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T20:18:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125670410792628727"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/JangHeya8964/s…",
+          "end": 60,
+          "expanded_url": "https://twitter.com/JangHeya8964/status/2125554804445610262",
+          "start": 37,
+          "url": "https://t.co/J3YrVFlCxd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125670410792628727",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125554804445610262",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑得吾之腹甚痛！！找狗送杨枝甘露及不锈钢盆的来了。这波我家狗来了都不想吃 https://t.co/J3YrVFlCxd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11679,
+        "height": 1280,
+        "media_key": "13_2125554749965824000",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125554749965824000/img/frkuwiQnnX9fFVh4.jpg",
+        "public_metrics": {
+          "view_count": 133413
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125554749965824000/vid/avc1/320x568/GHi8nGiZPCzUOKjX.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125554749965824000/vid/avc1/480x852/tThjHZcLWxcNZKY6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125554749965824000/vid/avc1/720x1280/nv4a5l48xoOa1_Mv.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125554749965824000/pl/ztxl3OuuIRb2rIli.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2125554749936451584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX98yIybQAAI8PS.jpg",
+        "width": 868
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2125670410792628727",
+        "created_at": "2026-11-25T19:18:13.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125670410792628727"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JangHeya8964/s…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/JangHeya8964/status/2125554804445610262",
+              "start": 37,
+              "url": "https://t.co/J3YrVFlCxd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125670410792628727",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125554804445610262",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑得吾之腹甚痛！！找狗送杨枝甘露及不锈钢盆的来了。这波我家狗来了都不想吃 https://t.co/J3YrVFlCxd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125554749965824000",
+            "3_2125554749936451584"
+          ]
+        },
+        "author_id": "1948550509801127936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125554804445610262",
+        "created_at": "2026-11-25T11:38:50.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:38:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125554804445610262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2ZDhffspJ3",
+              "end": 53,
+              "expanded_url": "https://x.com/JangHeya8964/status/2125554804445610262/video/1",
+              "media_key": "13_2125554749965824000",
+              "start": 30,
+              "url": "https://t.co/2ZDhffspJ3"
+            },
+            {
+              "display_url": "pic.x.com/2ZDhffspJ3",
+              "end": 53,
+              "expanded_url": "https://x.com/JangHeya8964/status/2125554804445610262/photo/2",
+              "media_key": "3_2125554749936451584",
+              "start": 30,
+              "url": "https://t.co/2ZDhffspJ3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125554804445610262",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125554749965824000"
+          },
+          {
+            "media_key": "3_2125554749936451584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 195670,
+          "like_count": 778,
+          "quote_count": 26,
+          "reply_count": 218,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "唉我笑得好难受，你们敢信这个视频是为了钓个字母圈的小狗吗。 https://t.co/2ZDhffspJ3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2125670410792628727",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1299,
+          "like_count": 30310,
+          "listed_count": 2,
+          "media_count": 607,
+          "tweet_count": 7024
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-25T01:07:08.000Z",
+        "description": "一种相思花自飘零水自流",
+        "id": "1948550509801127936",
+        "is_identity_verified": false,
+        "location": "我还有好多话想说",
+        "most_recent_tweet_id": "2125665587447927026",
+        "name": "葱之蹄",
+        "pinned_tweet_id": "2123090412034502659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948550509801127936/1785764445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984834476346601472/7FgK4s-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 253,
+          "like_count": 17857,
+          "listed_count": 2,
+          "media_count": 425,
+          "tweet_count": 4641
+        },
+        "url": "",
+        "username": "JangHeya8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

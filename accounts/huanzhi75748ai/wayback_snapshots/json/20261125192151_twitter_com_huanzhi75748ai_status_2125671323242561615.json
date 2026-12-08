@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2125671323242561615",
+    "created_at": "2026-11-25T19:21:51.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T20:21:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125671323242561615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2123639778965172224",
+          "start": 3,
+          "username": "qsy1499"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125671323242561615",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125373452567892131",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qsy1499: 我就算自慰一千次我也都不可能出去约炮乱搞"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2125671323242561615",
+        "created_at": "2026-11-25T19:21:51.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125671323242561615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2123639778965172224",
+              "start": 3,
+              "username": "qsy1499"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125671323242561615",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125373452567892131",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qsy1499: 我就算自慰一千次我也都不可能出去约炮乱搞"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123639778965172224",
+        "conversation_id": "2125373452567892131",
+        "created_at": "2026-11-24T23:38:13.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:38:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125373452567892131"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125373452567892131",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 55762,
+          "like_count": 674,
+          "quote_count": 5,
+          "reply_count": 129,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "我就算自慰一千次我也都不可能出去约炮乱搞"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2125671323242561615",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1299,
+          "like_count": 30314,
+          "listed_count": 2,
+          "media_count": 607,
+          "tweet_count": 7026
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-20T04:51:14.000Z",
+        "description": "4i/双/s/妹1/yyz 穹悠曜施推 萝莉控 153/120  手控 是个床睡断电子产品玩烂的宅女平时爱玩点小gal和易次元 喜欢猫咪 年龄可以认为和我身高一样萝莉…  不聊骚谢谢我不会 是个敏感的人请不要伤害我… 也别靠近我",
+        "id": "2123639778965172224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125560609714655731",
+        "name": "清苏颖",
+        "pinned_tweet_id": "2124637870908670105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123639778965172224/1795259198",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123641015613722624/YgNDxWuC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 14,
+          "like_count": 1047,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 448
+        },
+        "url": "",
+        "username": "qsy1499",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

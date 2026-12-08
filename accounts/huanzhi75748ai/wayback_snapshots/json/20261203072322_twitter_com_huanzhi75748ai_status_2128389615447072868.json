@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2128186863907406105",
+    "created_at": "2026-12-03T07:23:22.000Z",
+    "display_text_range": [
+      17,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T08:23:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128389615447072868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1947512907727835136",
+          "start": 0,
+          "username": "Kuguadawang6677"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128389615447072868",
+    "in_reply_to_user_id": "1947512907727835136",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128186863907406105",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kuguadawang6677 嘎哒嘎哒……嗯嗯……搞搞～小啾啾～"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2128186863907406105].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2128186863907406105",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2128186863907406105"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2128186863907406105",
+        "created_at": "2026-12-03T07:23:22.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:23:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128389615447072868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1947512907727835136",
+              "start": 0,
+              "username": "Kuguadawang6677"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128389615447072868",
+        "in_reply_to_user_id": "1947512907727835136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128186863907406105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kuguadawang6677 嘎哒嘎哒……嗯嗯……搞搞～小啾啾～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2128389615447072868",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 373,
+          "following_count": 1298,
+          "like_count": 30354,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 7031
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-22T04:24:22.000Z",
+        "description": "上天赐予我禮物",
+        "id": "1947512907727835136",
+        "is_identity_verified": false,
+        "location": "我他妈就发了",
+        "most_recent_tweet_id": "2086386905135145075",
+        "name": "Bionic",
+        "pinned_tweet_id": "2051521099368665397",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947512907727835136/1785774496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065823255534223361/ht91W4r4_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 170,
+          "like_count": 5257,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 1506
+        },
+        "url": "",
+        "username": "Kuguadawang6677",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

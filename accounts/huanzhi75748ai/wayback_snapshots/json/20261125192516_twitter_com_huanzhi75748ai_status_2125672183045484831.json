@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125474485122023424"
+      ],
+      "media_source_tweet_id": [
+        "2125474492319478078"
+      ]
+    },
+    "author_id": "1493643433499582474",
+    "conversation_id": "2125672183045484831",
+    "created_at": "2026-11-25T19:25:16.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T20:25:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125672183045484831"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1984179030581723136",
+          "start": 3,
+          "username": "velouraiin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7tWKXuCoLN",
+          "end": 86,
+          "expanded_url": "https://x.com/velouraiin/status/2125474492319478078/photo/1",
+          "media_key": "3_2125474485122023424",
+          "start": 63,
+          "url": "https://t.co/7tWKXuCoLN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125672183045484831",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "3_2125474485122023424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3332
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125474492319478078",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @velouraiin: “sorry gue lagi sibuk”\n\nSIBUK YANG DI MAKSUD : https://t.co/7tWKXuCoLN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2125474485122023424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8zyHDawAApa87.jpg",
+        "width": 1170
+      },
+      {
+        "height": 465,
+        "media_key": "3_2125474485143019520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8zyHIbIAARZjw.jpg",
+        "width": 467
+      },
+      {
+        "height": 576,
+        "media_key": "3_2125474485151412224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8zyHKbMAAOicI.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125474485122023424"
+          ],
+          "media_source_tweet_id": [
+            "2125474492319478078"
+          ]
+        },
+        "author_id": "1493643433499582474",
+        "conversation_id": "2125672183045484831",
+        "created_at": "2026-11-25T19:25:16.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:25:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125672183045484831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1984179030581723136",
+              "start": 3,
+              "username": "velouraiin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7tWKXuCoLN",
+              "end": 86,
+              "expanded_url": "https://x.com/velouraiin/status/2125474492319478078/photo/1",
+              "media_key": "3_2125474485122023424",
+              "start": 63,
+              "url": "https://t.co/7tWKXuCoLN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125672183045484831",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2125474485122023424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3332
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125474492319478078",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @velouraiin: “sorry gue lagi sibuk”\n\nSIBUK YANG DI MAKSUD : https://t.co/7tWKXuCoLN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125474485122023424",
+            "3_2125474485143019520",
+            "3_2125474485151412224"
+          ]
+        },
+        "author_id": "1984179030581723136",
+        "conversation_id": "2125474492319478078",
+        "created_at": "2026-11-25T06:19:43.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T07:19:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125474492319478078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7tWKXuCoLN",
+              "end": 70,
+              "expanded_url": "https://x.com/velouraiin/status/2125474492319478078/photo/1",
+              "media_key": "3_2125474485122023424",
+              "start": 47,
+              "url": "https://t.co/7tWKXuCoLN"
+            },
+            {
+              "display_url": "pic.x.com/7tWKXuCoLN",
+              "end": 70,
+              "expanded_url": "https://x.com/velouraiin/status/2125474492319478078/photo/2",
+              "media_key": "3_2125474485143019520",
+              "start": 47,
+              "url": "https://t.co/7tWKXuCoLN"
+            },
+            {
+              "display_url": "pic.x.com/7tWKXuCoLN",
+              "end": 70,
+              "expanded_url": "https://x.com/velouraiin/status/2125474492319478078/photo/3",
+              "media_key": "3_2125474485151412224",
+              "start": 47,
+              "url": "https://t.co/7tWKXuCoLN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125474492319478078",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2125474485122023424"
+          },
+          {
+            "media_key": "3_2125474485143019520"
+          },
+          {
+            "media_key": "3_2125474485151412224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 216,
+          "impression_count": 117308,
+          "like_count": 11543,
+          "quote_count": 55,
+          "reply_count": 22,
+          "retweet_count": 3332
+        },
+        "reply_settings": "everyone",
+        "text": "“sorry gue lagi sibuk”\n\nSIBUK YANG DI MAKSUD : https://t.co/7tWKXuCoLN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2125672183045484831",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 1299,
+          "like_count": 30316,
+          "listed_count": 2,
+          "media_count": 607,
+          "tweet_count": 7028
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T08:42:22.000Z",
+        "description": "just a girl with a big dreams",
+        "id": "1984179030581723136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125671722351575306",
+        "name": "n",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984179030581723136/1794109350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119274280899035136/KB5STAdo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2009,
+          "following_count": 2136,
+          "like_count": 5271,
+          "listed_count": 0,
+          "media_count": 858,
+          "tweet_count": 5936
+        },
+        "url": "",
+        "username": "velouraiin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

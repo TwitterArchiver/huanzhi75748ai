@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1493643433499582474",
+    "conversation_id": "2115125517854834884",
+    "created_at": "2026-10-27T16:56:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:56:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115125517854834884"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1972097139896684544",
+          "start": 3,
+          "username": "ovo000h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115125517854834884",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115039083462631472",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovo000h: 有时候 我很羡慕有些人可以不计后果的做出伤人的事 然后轻松的离开 像是人间蒸发一样消失得无影无踪。让一切痛苦和愧疚由对方来承担 只是他们不知道这份痛苦会对这个人未来的经历造成多么大的影响 我也想努力去恨那些曾经伤害过我的人 但是每次气在心头我就会转念一…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1493643433499582474",
+        "conversation_id": "2115125517854834884",
+        "created_at": "2026-10-27T16:56:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115125517854834884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1972097139896684544",
+              "start": 3,
+              "username": "ovo000h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115125517854834884",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115039083462631472",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovo000h: 有时候 我很羡慕有些人可以不计后果的做出伤人的事 然后轻松的离开 像是人间蒸发一样消失得无影无踪。让一切痛苦和愧疚由对方来承担 只是他们不知道这份痛苦会对这个人未来的经历造成多么大的影响 我也想努力去恨那些曾经伤害过我的人 但是每次气在心头我就会转念一…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972097139896684544",
+        "conversation_id": "2115039083462631472",
+        "created_at": "2026-10-27T11:13:07.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:13:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115039083462631472"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115039083462631472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 4350,
+          "like_count": 216,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "有时候 我很羡慕有些人可以不计后果的做出伤人的事 然后轻松的离开 像是人间蒸发一样消失得无影无踪。让一切痛苦和愧疚由对方来承担 只是他们不知道这份痛苦会对这个人未来的经历造成多么大的影响 我也想努力去恨那些曾经伤害过我的人 但是每次气在心头我就会转念一想：“或许他们也有苦衷”。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-15T17:48:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "我叫欢知\n歡喜對你的認知",
+        "id": "1493643433499582474",
+        "is_identity_verified": false,
+        "location": "🌐地球",
+        "most_recent_tweet_id": "2115125517854834884",
+        "name": "誕生於人性之惡的孩子",
+        "pinned_tweet_id": "1843364463023690037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1493643433499582474/1780515972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041135994397933568/C4ASxXnv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378,
+          "following_count": 1314,
+          "like_count": 31371,
+          "listed_count": 2,
+          "media_count": 604,
+          "tweet_count": 6952
+        },
+        "url": "",
+        "username": "huanzhi75748ai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T00:33:09.000Z",
+        "description": "活着玩的",
+        "id": "1972097139896684544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115121437170438373",
+        "name": "社交孤儿",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113107687928123392/2ZHKUqSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1177,
+          "following_count": 3,
+          "like_count": 194,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 177
+        },
+        "url": "",
+        "username": "ovo000h",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
